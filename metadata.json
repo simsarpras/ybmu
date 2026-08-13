@@ -1,0 +1,6 @@
+{
+  "name": "SLB G YBMU Baleendah",
+  "description": "Aplikasi website dan sistem informasi SLB G YBMU Baleendah",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
